@@ -9,6 +9,8 @@
         <a href="mailto:cuviper@gmail.com" lang="en-US">Josh Stone</a>
 -security-coordinator-2-email-anchor =
         <a href="mailto:emily@emilyalbini.it" lang="en-US">Emily Albini</a>
+-security-coordinator-3-email-anchor =
+        <a href="mailto:walterpearce@rustfoundation.org" lang="en-US">Walter Pearce</a>
 
 -internals-rust-lang-org-href =
         https://internals.rust-lang.org/
