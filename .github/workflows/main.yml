@@ -66,7 +66,7 @@ jobs:
     permissions:
       contents: read
       pages: write # Required by `actions/deploy-pages` to deploy to Pages.
-      id-token: write
+      id-token: write # Required by `actions/deploy-pages` to verify the deployment originates from an appropriate source.
     runs-on: ubuntu-latest
     steps:
       - name: Deploy to GitHub Pages
