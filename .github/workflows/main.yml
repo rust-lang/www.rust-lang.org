@@ -65,7 +65,7 @@ jobs:
       name: github-pages
     permissions:
       contents: read
-      pages: write
+      pages: write # Required by `actions/deploy-pages` to deploy to Pages.
       id-token: write
     runs-on: ubuntu-latest
     steps:
