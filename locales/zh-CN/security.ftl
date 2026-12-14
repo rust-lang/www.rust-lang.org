@@ -15,6 +15,7 @@ security-reporting-description--2025-07 =
             <ul>
                 <li>{ -security-coordinator-1-email-anchor }</li>
                 <li>{ -security-coordinator-2-email-anchor }</li>
+                <li>{ -security-coordinator-3-email-anchor }</li>
             </ul>
           </li>
           <li>在 <a href="{ -internals-rust-lang-org-href }">internals 论坛</a> 上发帖</li>

@@ -12,10 +12,11 @@ security-reporting-description--2025-07 =
         <p>If you have not received a reply to your email within 48 hours, or have not heard from the security team for the past five days, there are a few steps you can take (in order):</p>
         <ul>
           <li>
-            Contact both the security coordinators directly:
+            Contact the security coordinators directly:
             <ul>
                 <li>{ -security-coordinator-1-email-anchor }</li>
                 <li>{ -security-coordinator-2-email-anchor }</li>
+                <li>{ -security-coordinator-3-email-anchor }</li>
             </ul>
           </li>
           <li>Post on the <a href="{ -internals-rust-lang-org-href }">internals forums</a></li>
