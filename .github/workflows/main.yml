@@ -19,9 +19,10 @@ jobs:
     steps:
       - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
 
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          components: clippy,rustfmt
+      - run: rustup install ${TOOLCHAIN} -c ${COMPONENTS} --default
+        env:
+          TOOLCHAIN: stable
+          COMPONENTS: clippy,rustfmt
 
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
 
