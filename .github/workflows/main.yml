@@ -11,6 +11,9 @@ on:
     # Time must be kept in sync with the `autoupdate` parameter in
     # `templates/components/footer.html.hbs`.
     - cron: '0 22 * * *'
+
+permissions: {}
+
 env:
   RUST_BACKTRACE: 1
 jobs:
