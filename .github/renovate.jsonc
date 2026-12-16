@@ -1,0 +1,33 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>rust-lang/renovate", ":semanticCommits"],
+  // Note: At the time of writing, lockfile maintenance PRs can introduce
+  // dependencies newer than this. This is expected to change in the future, but
+  // you can opt-in to the new behavior early if you'd like. See:
+  // https://docs.renovatebot.com/configuration-options/#minimumreleaseagepackagemanagersync
+  "minimumReleaseAge": "7 days",
+  "lockFileMaintenance": {
+    "extends": [
+      // First day of the month, between 12:00 AM and 03:59 AM UTC.
+      "schedule:monthly"
+    ]
+  },
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "extends": [
+        // First day of the month, between 12:00 AM and 03:59 AM UTC.
+        "schedule:monthly",
+        ":semanticCommitTypeAll(ci)"
+      ]
+    },
+    {
+      "matchManagers": ["cargo"],
+      "extends": [
+        // First day of the month, between 12:00 AM and 03:59 AM UTC.
+        "schedule:monthly",
+        ":semanticCommitTypeAll(build)"
+      ]
+    }
+  ]
+}
